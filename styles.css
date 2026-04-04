@@ -866,6 +866,19 @@ section {
   opacity: 0.5;
 }
 
+.footer-easter-egg {
+  display: block;
+  width: 160px;
+  margin: 0 auto 12px;
+  opacity: 0.7;
+  mix-blend-mode: lighten;
+  transition: opacity 0.3s ease;
+}
+
+.footer-easter-egg:hover {
+  opacity: 1;
+}
+
 /* ============================================
    RESPONSIVE — Tablet
    ============================================ */
